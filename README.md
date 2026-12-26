@@ -1,6 +1,6 @@
-# Hi, I'm Weregwe Rhema Bright 👋
+# Hi, I'm Weregwe Rhema-Bright 👋
 
-**Software Engineering student @ CATUC (200 level)** — aspiring AI/ML engineer exploring how artificial intelligence can transform healthcare and medicine.
+**Software Engineering student CATUC(Catholic University of Cameroon, 200 level)** — aspiring AI/ML engineer exploring how artificial intelligence can transform healthcare and medicine.
 
 ---
 
